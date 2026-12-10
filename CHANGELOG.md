@@ -1,3 +1,5 @@
+## [0.11.124](https://github.com/RouHim/beammp-server-beiwagen/compare/0.11.123...0.11.124) (2026-12-10)
+
 ## [0.11.123](https://github.com/RouHim/beammp-server-beiwagen/compare/0.11.122...0.11.123) (2026-12-09)
 
 ## [0.11.122](https://github.com/RouHim/beammp-server-beiwagen/compare/0.11.121...0.11.122) (2026-12-07)
